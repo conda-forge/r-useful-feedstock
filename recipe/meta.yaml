@@ -3,7 +3,7 @@
 
 package:
   name: r-useful
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: ccf8631796d572a12cac44cfbf1e088e02bfba36990a3448bbfbe1323d9855cf
 
 build:
-  number: 0
+  number: 1
   noarch: generic
 
   rpaths:
